@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sabor Dos Terres: helado gourmet de café mexicano y turrón de Jijona."
+    />
+    <title>Sabor Dos Terres | Home</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="header-row">
+          <a class="brand" href="./index.html">
+            <img src="./Logo.jpg" alt="Logo Sabor Dos Terres" />
+            <span class="brand-name" data-i18n="brandName">Sabor Dos Terres</span>
+          </a>
+          <div class="language-box">
+            <label for="languageSelect" data-i18n="languageLabel">Idioma:</label>
+            <select id="languageSelect" aria-label="Selector de idioma">
+              <option value="es">ES</option>
+              <option value="en">EN</option>
+              <option value="ca">CA</option>
+            </select>
+          </div>
+        </div>
+        <nav class="main-nav">
+          <a class="active" href="./index.html" data-i18n="navHome">Home</a>
+          <a href="./categorias.html" data-i18n="navCategories">Categorías</a>
+          <a href="./quienes-somos.html" data-i18n="navAbout">Quiénes somos</a>
+          <a href="./contacto.html" data-i18n="navContact">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <h1 data-i18n="homeTitle">
+              Fusión artesanal de café mexicano y turrón de Jijona
+            </h1>
+            <p data-i18n="homeSubtitle">
+              Descubre Sabor Dos Terres, un helado gourmet que une tradición,
+              calidad e innovación en cada cucharada.
+            </p>
+            <a class="btn" href="./categorias.html" data-i18n="homeButton"
+              >Ver categorías y productos</a
+            >
+          </div>
+          <img class="hero-logo" src="./Logo.jpg" alt="Logo principal de la marca" />
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2 data-i18n="homeSectionTitle">Nuestra propuesta</h2>
+          <p data-i18n="homeSectionText">
+            Creamos una experiencia única combinando café de altura de Chiapas
+            con la suavidad del turrón español. Apostamos por ingredientes
+            naturales, sostenibles y comercio justo.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2 data-i18n="homeHighlightsTitle">Lo que nos hace diferentes</h2>
+          <div class="cards">
+            <article class="card">
+              <h3 data-i18n="homeHighlight1Title">Calidad artesanal</h3>
+              <p data-i18n="homeHighlight1Text">
+                Producción cuidada, sabores intensos y textura cremosa en formato
+                premium de 120 ml.
+              </p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="homeHighlight2Title">Fusión cultural</h3>
+              <p data-i18n="homeHighlight2Text">
+                Unimos dos tradiciones gastronómicas con identidad propia: México y
+                España.
+              </p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="homeHighlight3Title">Sostenibilidad</h3>
+              <p data-i18n="homeHighlight3Text">
+                Compromiso con prácticas responsables, proveedores de calidad y
+                consumo consciente.
+              </p>
+            </article>
+            <article class="card">
+              <h3 data-i18n="homeHighlight4Title">Visión internacional</h3>
+              <p data-i18n="homeHighlight4Text">
+                Nacemos en Girona con mirada global hacia mercados como EE. UU. y
+                Japón.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container" data-i18n="footerText">
+        Sabor Dos Terres - Helado gourmet de fusión México + España
+      </div>
+    </footer>
+
+    <script src="./js/i18n.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>

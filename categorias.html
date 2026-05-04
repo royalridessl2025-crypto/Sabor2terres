@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Categorías y productos de Sabor Dos Terres."
+    />
+    <title>Sabor Dos Terres | Categorías</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="header-row">
+          <a class="brand" href="./index.html">
+            <img src="./Logo.jpg" alt="Logo Sabor Dos Terres" />
+            <span class="brand-name" data-i18n="brandName">Sabor Dos Terres</span>
+          </a>
+          <div class="language-box">
+            <label for="languageSelect" data-i18n="languageLabel">Idioma:</label>
+            <select id="languageSelect" aria-label="Selector de idioma">
+              <option value="es">ES</option>
+              <option value="en">EN</option>
+              <option value="ca">CA</option>
+            </select>
+          </div>
+        </div>
+        <nav class="main-nav">
+          <a href="./index.html" data-i18n="navHome">Home</a>
+          <a class="active" href="./categorias.html" data-i18n="navCategories"
+            >Categorías</a
+          >
+          <a href="./quienes-somos.html" data-i18n="navAbout">Quiénes somos</a>
+          <a href="./contacto.html" data-i18n="navContact">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <h1 data-i18n="categoriesTitle">Categorías y productos</h1>
+        <p data-i18n="categoriesIntro">
+          Estas son nuestras dos líneas principales, con un mínimo de cuatro
+          productos gourmet (dos por categoría).
+        </p>
+      </div>
+    </main>
+
+    <section class="section">
+      <div class="container">
+        <h2 data-i18n="cat1Title">Helados de Fusión</h2>
+        <div class="cards">
+          <article class="card">
+            <span class="product-tag" data-i18n="productLabel">Producto</span>
+            <h3 data-i18n="p1Name">Sabor Dos Terres Clásico</h3>
+            <p data-i18n="p1Desc">
+              Café de Chiapas + turrón de Jijona. Equilibrio entre notas tostadas
+              y dulzor mediterráneo.
+            </p>
+            <span class="product-price" data-i18n="productPrice"
+              >PVP recomendado: 3,50 EUR</span
+            >
+          </article>
+          <article class="card">
+            <span class="product-tag" data-i18n="productLabel">Producto</span>
+            <h3 data-i18n="p2Name">Mezcal & Café</h3>
+            <p data-i18n="p2Desc">
+              Versión intensa y elegante con matices ahumados y perfil gourmet para
+              paladares curiosos.
+            </p>
+            <span class="product-price" data-i18n="productPrice"
+              >PVP recomendado: 3,50 EUR</span
+            >
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 data-i18n="cat2Title">Ediciones Gourmet</h2>
+        <div class="cards">
+          <article class="card">
+            <span class="product-tag" data-i18n="productLabel">Producto</span>
+            <h3 data-i18n="p3Name">Turrón de Jijona & Vainilla de Papantla</h3>
+            <p data-i18n="p3Desc">
+              Combinación cremosa y aromática que realza la tradición española con
+              vainilla mexicana.
+            </p>
+            <span class="product-price" data-i18n="productPrice"
+              >PVP recomendado: 3,50 EUR</span
+            >
+          </article>
+          <article class="card">
+            <span class="product-tag" data-i18n="productLabel">Producto</span>
+            <h3 data-i18n="p4Name">Edición Tokio</h3>
+            <p data-i18n="p4Desc">
+              Textura extra sedosa y dulzor equilibrado, inspirada en el público
+              premium japonés.
+            </p>
+            <span class="product-price" data-i18n="productPrice"
+              >PVP recomendado: 3,50 EUR</span
+            >
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container" data-i18n="footerText">
+        Sabor Dos Terres - Helado gourmet de fusión México + España
+      </div>
+    </footer>
+
+    <script src="./js/i18n.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>

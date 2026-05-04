@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Conoce la misión, visión y valores de Sabor Dos Terres."
+    />
+    <title>Sabor Dos Terres | Quiénes somos</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="header-row">
+          <a class="brand" href="./index.html">
+            <img src="./Logo.jpg" alt="Logo Sabor Dos Terres" />
+            <span class="brand-name" data-i18n="brandName">Sabor Dos Terres</span>
+          </a>
+          <div class="language-box">
+            <label for="languageSelect" data-i18n="languageLabel">Idioma:</label>
+            <select id="languageSelect" aria-label="Selector de idioma">
+              <option value="es">ES</option>
+              <option value="en">EN</option>
+              <option value="ca">CA</option>
+            </select>
+          </div>
+        </div>
+        <nav class="main-nav">
+          <a href="./index.html" data-i18n="navHome">Home</a>
+          <a href="./categorias.html" data-i18n="navCategories">Categorías</a>
+          <a class="active" href="./quienes-somos.html" data-i18n="navAbout"
+            >Quiénes somos</a
+          >
+          <a href="./contacto.html" data-i18n="navContact">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <h1 data-i18n="aboutTitle">Quiénes somos</h1>
+          <p data-i18n="aboutIntro">
+            Sabor Dos Terres nace para crear un helado gourmet innovador que
+            combine la cultura mexicana y la tradición española en una propuesta
+            auténtica.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container cards">
+          <article class="card">
+            <h2 data-i18n="aboutMissionTitle">Misión</h2>
+            <p data-i18n="aboutMissionText">
+              Brindar una experiencia gastronómica única con ingredientes
+              naturales, comercio justo y una fusión artesanal entre café mexicano
+              y turrón español.
+            </p>
+          </article>
+
+          <article class="card">
+            <h2 data-i18n="aboutVisionTitle">Visión</h2>
+            <p data-i18n="aboutVisionText">
+              Ser reconocidos a nivel nacional e internacional como una marca de
+              helado gourmet de fusión cultural, comprometida con la calidad y la
+              sostenibilidad.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2 data-i18n="aboutValuesTitle">Valores</h2>
+          <div class="cards">
+            <article class="card">
+              <p data-i18n="aboutValue1">
+                Calidad artesanal en cada lote y selección cuidada de ingredientes.
+              </p>
+            </article>
+            <article class="card">
+              <p data-i18n="aboutValue2">
+                Innovación con propósito para reinventar sabores tradicionales.
+              </p>
+            </article>
+            <article class="card">
+              <p data-i18n="aboutValue3">
+                Sostenibilidad en producción, envase y cadena de valor.
+              </p>
+            </article>
+            <article class="card">
+              <p data-i18n="aboutValue4">
+                Compromiso con comercio justo y crecimiento responsable.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container" data-i18n="footerText">
+        Sabor Dos Terres - Helado gourmet de fusión México + España
+      </div>
+    </footer>
+
+    <script src="./js/i18n.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>

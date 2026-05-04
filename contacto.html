@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Contacto de Sabor Dos Terres para colaboraciones y distribución."
+    />
+    <title>Sabor Dos Terres | Contacto</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="header-row">
+          <a class="brand" href="./index.html">
+            <img src="./Logo.jpg" alt="Logo Sabor Dos Terres" />
+            <span class="brand-name" data-i18n="brandName">Sabor Dos Terres</span>
+          </a>
+          <div class="language-box">
+            <label for="languageSelect" data-i18n="languageLabel">Idioma:</label>
+            <select id="languageSelect" aria-label="Selector de idioma">
+              <option value="es">ES</option>
+              <option value="en">EN</option>
+              <option value="ca">CA</option>
+            </select>
+          </div>
+        </div>
+        <nav class="main-nav">
+          <a href="./index.html" data-i18n="navHome">Home</a>
+          <a href="./categorias.html" data-i18n="navCategories">Categorías</a>
+          <a href="./quienes-somos.html" data-i18n="navAbout">Quiénes somos</a>
+          <a class="active" href="./contacto.html" data-i18n="navContact"
+            >Contacto</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <h1 data-i18n="contactTitle">Contacto</h1>
+          <p data-i18n="contactIntro">
+            Si quieres colaborar, distribuir o conocer más sobre el proyecto,
+            escríbenos:
+          </p>
+
+          <ul class="contact-list">
+            <li>
+              <strong data-i18n="contactEmailLabel">Email:</strong>
+              hola@sabordosterres.com
+            </li>
+            <li>
+              <strong data-i18n="contactPhoneLabel">Teléfono:</strong>
+              +34 972 000 000
+            </li>
+            <li>
+              <strong data-i18n="contactAddressLabel">Dirección:</strong>
+              Carrer de la Fusión 12, 17001 Girona, España
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container card">
+          <h2 data-i18n="contactScheduleTitle">Horario de atención</h2>
+          <p data-i18n="contactScheduleText">Lunes a viernes de 9:00 a 18:00</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container" data-i18n="footerText">
+        Sabor Dos Terres - Helado gourmet de fusión México + España
+      </div>
+    </footer>
+
+    <script src="./js/i18n.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
