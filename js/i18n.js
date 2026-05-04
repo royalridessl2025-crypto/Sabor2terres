@@ -47,7 +47,7 @@ const translations = {
     p4Name: "Edición Tokio",
     p4Desc:
       "Textura extra sedosa y dulzor equilibrado, inspirada en el público premium japonés.",
-    productPrice: "PVP recomendado: 3,50 EUR",
+    productPrice: "PVP recomendado: 5,50 EUR",
 
     aboutTitle: "Quiénes somos",
     aboutIntro:
@@ -205,7 +205,7 @@ const translations = {
     p4Name: "Edició Tòquio",
     p4Desc:
       "Textura extra sedosa i dolçor equilibrada, inspirada en el públic premium japonès.",
-    productPrice: "PVP recomanat: 3,50 EUR",
+    productPrice: "PVP recomanat: 5,50 EUR",
 
     aboutTitle: "Qui som",
     aboutIntro:
